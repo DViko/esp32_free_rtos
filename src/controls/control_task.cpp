@@ -1,7 +1,7 @@
-#include "controls/control_task.hpp"
-
 #include "config.hpp"
-#include "sensors/sensors_data.hpp"
+#include "controls/control_task.hpp"
+#include "sensors/sensors_task.hpp"
+
 
 namespace motion::control
 {
@@ -31,11 +31,6 @@ namespace motion::control
 
                 // TODO: Control calculations
             }
-
-            context->metrics->cycles.fetch_add(
-                1,
-                std::memory_order_relaxed
-            );
         }
     }
 

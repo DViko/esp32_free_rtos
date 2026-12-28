@@ -22,8 +22,4 @@ namespace motion::tasks {
         "ControlTask", 4096, 3, 1
     };
 
-    inline constexpr TaskConfig TELEMETRY_TASK_CONFIG{
-        "TelemetryTask", 4096, 1, 0
-    };
-
 }
